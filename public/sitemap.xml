@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://sharetea.ca/</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/shareteahero.jpg</image:loc>
+      <image:title>Sharetea Bubble Tea Shop</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/about</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/contact</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/gallery</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/classicblack.jpg</image:loc>
+      <image:title>Classic Black Milk Tea</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/classic-black-milk-tea</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/classicblack.jpg</image:loc>
+      <image:title>Classic Black Milk Tea</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/matcha-fresh-milk</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/matchafresh.png</image:loc>
+      <image:title>Matcha with Fresh Milk</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/lime-mojito</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/lime.jpg</image:loc>
+      <image:title>Lime Mojito</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/thai-tea-ice-blend</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/thai.png</image:loc>
+      <image:title>Thai Tea Ice Blend with Boba</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/wintermelon-lemonade</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/winter.png</image:loc>
+      <image:title>Wintermelon Lemonade</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://sharetea.ca/dishes/strawberry-ice-blend</loc>
+    <lastmod>2025-01-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://sharetea.ca/strawberry.png</image:loc>
+      <image:title>Strawberry Ice Blended with Lychee Jelly and Ice Cream</image:title>
+    </image:image>
+  </url>
+</urlset>

@@ -1,0 +1,27 @@
+{
+  "name": "Sharetea",
+  "short_name": "Sharetea",
+  "description": "Premium bubble tea and fresh drinks in Surrey, BC",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#FF6B35",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/sharetealogo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/sharetealogo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["food", "restaurant", "lifestyle"],
+  "lang": "en",
+  "dir": "ltr"
+}
